@@ -7,4 +7,4 @@ By connecting various parties through [Cardano](https://cardano.org) blockchain,
 
 ### Use case workflow
 
-![POCRE use case workflow](./resources/POCRE%20-%20use%20case%20workflow.png)
+![POCRE use case workflow](https://github.com/e-Learning-DAO/POCRE/blob/main/resources/POCRE%20-%20use%20case%20workflow.png)
