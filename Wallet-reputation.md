@@ -1,7 +1,7 @@
 ![pocre-steps wallet](https://user-images.githubusercontent.com/598726/197406621-33f235ca-f791-4275-9a21-a7bf51971231.png)
 
 #
-In POCRE a user profile is linked to its crypto wallet, which is a typical Cardano wallet address (e.g. our eLearningDAO treasure address `addr1x8dgthgc5tgk9v70jzaesgsexs92yhqfq39gy5vnzyuvssw6shw33gk3v2euly9mnq3pjdq25fwqjpz2sfgexyfcepqsn3r7pu`) able to collect coins, tokens, etc.
+In POCRE a user profile is linked to its crypto wallet, which is a typical [Cardano wallet](https://docs.cardano.org/new-to-cardano/types-of-wallets) address (e.g. our eLearningDAO treasure address `addr1x8dgthgc5tgk9v70jzaesgsexs92yhqfq39gy5vnzyuvssw6shw33gk3v2euly9mnq3pjdq25fwqjpz2sfgexyfcepqsn3r7pu`) able to collect coins, tokens, etc.
 
 The wallet address of the user cannot be publicly exposed because it's hashed (one-way encryption) on DB.
 
