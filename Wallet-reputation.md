@@ -1,7 +1,6 @@
-![image](https://user-images.githubusercontent.com/598726/197027026-ce4afe1d-c056-4909-af16-fee73d5e6547.png)
-(This graphic representation is outdated)
+![pocre-steps wallet](https://user-images.githubusercontent.com/598726/197406621-33f235ca-f791-4275-9a21-a7bf51971231.png)
 
-***
+#
 In POCRE a user profile is linked to its crypto wallet, which is a typical Cardano wallet address (e.g. our eLearningDAO treasure address `addr1x8dgthgc5tgk9v70jzaesgsexs92yhqfq39gy5vnzyuvssw6shw33gk3v2euly9mnq3pjdq25fwqjpz2sfgexyfcepqsn3r7pu`) able to collect coins, tokens, etc.
 
 The wallet address of the user cannot be publicly exposed because it's hashed (one-way encryption) on DB.
@@ -37,8 +36,8 @@ If everything is fine and there are no claims from third users, the wait window 
 
 * 2 stars: 1 month
 
-* 3 stars: 1 week
+* 3 stars: 10 days
 
-* 4 stars: 1 day
+* 4 stars: 3 days
 
 * 5 stars: Not applicable, jury members cannot add any creation
