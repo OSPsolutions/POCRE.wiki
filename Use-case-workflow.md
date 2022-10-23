@@ -5,8 +5,7 @@ By connecting various parties through [Cardano](https://cardano.org) blockchain,
 - Claimer: Claim authorship acknowledgement
 - Jury: Resolving disputes
 
-# Use case workflow
-* 1st Creator: Autonomous authorship management
+# 1st Creator: Autonomous authorship management
 
 Alice decides to register her original creation ( e.g. a video of her dancing) in POCRE, to tell the world she is the author of it. She describes what she did and where it is viewable (as a link). 
 
