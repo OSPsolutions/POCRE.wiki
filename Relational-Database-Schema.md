@@ -1,0 +1,1 @@
+add the last updated schema image
