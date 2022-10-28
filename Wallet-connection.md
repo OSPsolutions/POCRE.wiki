@@ -9,3 +9,5 @@ To create a wallet address you can use different types of wallets, but in order 
 * [Flint](https://flint-wallet.com/)
 
 After the extension installation and wallet creation (or import if already existent), you can go to the POCRE wallet page, select your preferred extension and associate your POCRE profile (with the personal details you want to share) to your wallet.
+
+Be aware your wallet address is never publicly displayed and is not stored in POCRE DB.
