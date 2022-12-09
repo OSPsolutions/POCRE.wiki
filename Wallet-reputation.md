@@ -13,9 +13,9 @@ The wallet address of the user cannot be publicly exposed because it's hashed (o
 
 * 2 stars: Name, Surname, e-mail, phone number
 
-* 3 stars: Name, Surname, e-mail, phone number, basic reputation
+* 3 stars: Name, Surname, e-mail, phone number, basic reputation (at least 1 but less than 10 creations published)
 
-* 4 stars: Name, Surname, e-mail, phone number, high reputation, verified ID
+* 4 stars: Name, Surname, e-mail, phone number, verified ID, high reputation (minimum of 10 creations published)
 
 * 5 stars: Jury member
 
