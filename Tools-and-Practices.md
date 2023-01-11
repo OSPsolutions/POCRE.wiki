@@ -115,7 +115,9 @@ In the [base validation layer](https://github.com/eLearningDAO/POCRE/tree/main/a
 ## Error Handling 
 ### Frontend
 
-In frontend, we have made custom supersets of html5 form components that act as a wrapper to a core html component, [available here](https://github.com/eLearningDAO/POCRE/tree/main/app/web-frontend/src/components/uicore). The important part of these components are that they include form validation if used correctly with the custom [form component](https://github.com/eLearningDAO/POCRE/blob/main/app/web-frontend/src/components/uicore/Form/index.jsx). The form validations are done with react-hook-form composition api and in those we try to verify the validity of the submitted data, the correctness of this data is verified on the api when the data is submitted.
+In frontend, we have made custom supersets of html5 form components that act as a wrapper to a core component, [available here](https://github.com/eLearningDAO/POCRE/tree/main/app/web-frontend/src/components/uicore). The important part of these components are that they include form validation if used correctly with the custom [form component](https://github.com/eLearningDAO/POCRE/blob/main/app/web-frontend/src/components/uicore/Form/index.jsx). 
+
+Form validations are done with react-hook-form composition api and in those we try to verify the validity of the submitted data, the correctness of this data is verified when the data is sent to api.
 
 Example: The custom [Input](https://github.com/eLearningDAO/POCRE/blob/main/app/web-frontend/src/components/uicore/Input/index.jsx) has form validation if it is passed a correct name prop and hooked to the form component.  
 
@@ -123,10 +125,10 @@ Form Validation looks like this
 ![image](https://user-images.githubusercontent.com/68777211/211841383-82f7d840-0176-42a5-97fb-33e5f5523642.png)
 
 
-After the submission of data, the data gets sent to the api where we validate for both correctness and validity of data. If invalid, a response will be returned with a detailed error message which we display in the frontend as a separate block element like this (red block)
-![image](https://user-images.githubusercontent.com/68777211/211841534-52fd18ff-02d4-4d12-8ad0-9cebbf33082a.png).
+After the submission of the form, the data gets sent to the api where we validate for both correctness and validity of data. If invalid, a response will be returned with a detailed error message which we display in the frontend as a separate block element like this (red block)
+![image](https://user-images.githubusercontent.com/68777211/211841534-52fd18ff-02d4-4d12-8ad0-9cebbf33082a.png)
 
-This response message is displayed as green (success) when the api call is successfully and has no validation/correctness error.
+This response message is displayed as green (success) when the api call is successful and has no validation/correctness error.
 
 
 
