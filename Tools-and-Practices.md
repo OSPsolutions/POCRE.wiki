@@ -112,6 +112,20 @@ In the [base validation layer](https://github.com/eLearningDAO/POCRE/tree/main/a
 
 
 # Practices
+
+## Handling Business logic in API
+We have 4 main layers in api
+```
+|- route # acts as the interaction point for the end user
+|- validation # checks for validity of data
+|- control # handles business logic and checks for correctness of data
+|- service # handles modification to db (a worker to db)
+```
+
+There is an important distinction b/w the service and control layer i.e no business logic should be in the service layer. There is a neat trick to avoid mixing business logic in service layer, whenever you feel the need to import a service (lets say creation service) in another service (lets say user service) this is a place where we are mixing business logic. In this case the services should be imported in the relevant control layer and all business logic will move there.
+
+The only purpose of service layer is to make modifications to db. Anything else it does is most probably a business logic 
+
 ## Error Handling 
 ### Frontend
 
