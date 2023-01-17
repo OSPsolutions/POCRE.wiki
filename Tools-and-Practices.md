@@ -122,7 +122,7 @@ We have 4 main layers in api
 |- service # handles modification to db (a worker to db)
 ```
 
-There is an important distinction b/w the service and control layer i.e no business logic should be in the service layer. There is a neat trick to avoid mixing business logic in service layer, whenever you feel the need to import a service (lets say creation service) in another service (lets say user service) this is a place where we are mixing business logic. In this case the services should be imported in the relevant control layer and all business logic will move there.
+There is an important distinction b/w the service and control layer i.e no business logic should be in the service layer. There is a neat trick to avoid mixing business logic in service layer, whenever you feel the need to import a service (lets say creation service) in another service (lets say user service), this is a place where we are mixing business logic. In this case the services should be imported in the relevant control layer and all business logic will move there.
 
 The only purpose of service layer is to make modifications to db. Anything else it does is most probably a business logic 
 
