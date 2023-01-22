@@ -7,7 +7,7 @@
 
 ### Co-author
 * Free to refuse the recognition
-* - EVENT 2) -5 ADA to accept the recognition
+* -5 ADA to accept the recognition
 * - EVENT 2) -10 ADA to start a litigation
 
 ### Claimer
