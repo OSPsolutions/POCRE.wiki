@@ -7,12 +7,12 @@
 
 ### Co-author
 * Free to refuse the recognition
-* -5 ADA to accept the recognition
-* -10 ADA to start a litigation
+* - EVENT 2) -5 ADA to accept the recognition
+* - EVENT 2) -10 ADA to start a litigation
 
 ### Claimer
-* -5 ADA to claim the material
-* -10 ADA to start a litigation
+* - EVENT 3) -5 ADA to claim the material
+* - EVENT 1) -10 ADA to start a litigation
 
 ### Jury member
 * -1 ADA to accept the assignment
