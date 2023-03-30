@@ -8,11 +8,12 @@
 ### Co-author
 * Free to refuse the recognition
 * -5 ADA to accept the recognition
-* - EVENT 2) -10 ADA to confirm litigation (jury members are selected)
+* - EVENT 3) -10 ADA to confirm litigation (jury members are selected)
  
 ### Claimer
-* - EVENT 3) -5 ADA to claim the material won
-* - EVENT 1) -10 ADA to start a litigation
+* - EVENT 4) -5 ADA to claim the material won
+* - EVENT 1) -5 ADA to register a claim
+* - EVENT 2) -5 ADA to start a litigation
 
 ### Jury member
 * -1 ADA to accept the assignment
