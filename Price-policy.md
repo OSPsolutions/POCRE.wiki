@@ -11,9 +11,9 @@
 * - EVENT 3) -10 ADA to confirm litigation (jury members are selected)
  
 ### Claimer
-* - EVENT 4) -5 ADA to claim the material won
 * - EVENT 1) -5 ADA to register a claim
 * - EVENT 2) -5 ADA to start a litigation
+* - EVENT 4) -5 ADA to claim the material won
 
 ### Jury member
 * -1 ADA to accept the assignment
