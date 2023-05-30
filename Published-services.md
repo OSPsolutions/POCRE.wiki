@@ -1,5 +1,5 @@
 Website
-https://pocre.net
+https://www.pocre.net
 
 Swagger documentation
 https://pocre-api.herokuapp.com/v1/docs/
